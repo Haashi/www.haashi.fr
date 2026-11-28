@@ -148,7 +148,7 @@ languages:
           - job: "Development Engineer"
             company: "Esker"
             companyUrl: "https://www.esker.com/"
-            date: "Jan 2021 - Present"
+            date: "Jan 2021 - Nov 2026"
             location: 69100 Villeurbanne
             content: |
               Development of features on invoice delivery and payments (O2C). Automated web tests through Selenium. 
@@ -473,7 +473,7 @@ params:
       - job: "Ingénieur Développement"
         company: "Esker"
         companyUrl: "https://www.esker.fr/"
-        date: "Jan 2021 - Aujourd'hui"
+        date: "Jan 2021 - Nov 2026"
         location: 69100 Villeurbanne
         content: |
           Développement de fonctionnalités sur l'envoi de facture et le paiement (O2C). Tests automatisés avec Selenium.
